@@ -3,7 +3,7 @@ from .models import Product, Category
 
 @admin.register(Category)
 class CategoryAdmin(admin.ModelAdmin):
-    list_display = ('id', 'name', 'description')
+    list_display = ('id', 'name')
     search_fields = ('name',)
 
 
@@ -14,10 +14,8 @@ class ProductAdmin(admin.ModelAdmin):
         'name',
         'category',
         'price',
-        'created_at',
-        'updated_at',
     )
-    list_filter = ('category', 'created_at')
+    list_filter = ('category',)
     search_fields = ('name', 'description')
     ordering = ('name',)
 
