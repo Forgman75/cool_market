@@ -1,0 +1,197 @@
+[
+{
+    "model": "catalog.product",
+    "pk": 1,
+    "fields": {
+        "name": "MailPilot",
+        "description": "Сервис автоматизации email-рассылок и управления подписками",
+        "image": "",
+        "category": 1,
+        "price": "140.00",
+        "created_at": "2026-12-02T23:20:17.067Z",
+        "updated_at": "2026-12-03T15:59:26.722Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 2,
+    "fields": {
+        "name": "NewsFlow",
+        "description": "Платформа для создания и отправки новостных рассылок",
+        "image": "",
+        "category": 1,
+        "price": "125.00",
+        "created_at": "2026-12-02T23:22:41.554Z",
+        "updated_at": "2026-12-03T15:55:23.571Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 3,
+    "fields": {
+        "name": "SmartSender",
+        "description": "Инструмент персонализированных рассылок с аналитикой эффективности",
+        "image": "",
+        "category": 1,
+        "price": "205.00",
+        "created_at": "2026-12-02T23:24:07.942Z",
+        "updated_at": "2026-12-03T15:39:51.896Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 4,
+    "fields": {
+        "name": "BotAssistant",
+        "description": "Бот для автоматизации общения с клиентами и ответов на вопросы",
+        "image": "",
+        "category": 2,
+        "price": "155.00",
+        "created_at": "2026-12-02T23:29:24.809Z",
+        "updated_at": "2026-12-03T16:13:00.838Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 5,
+    "fields": {
+        "name": "ShopBot",
+        "description": "Телеграм-бот для приема заказов и управления продажами",
+        "image": "",
+        "category": 2,
+        "price": "250.00",
+        "created_at": "2026-12-02T23:30:32.308Z",
+        "updated_at": "2026-12-03T15:43:53.497Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 6,
+    "fields": {
+        "name": "TaskReminder",
+        "description": "Бот для напоминаний, планирования задач и контроля сроков",
+        "image": "",
+        "category": 2,
+        "price": "115.00",
+        "created_at": "2026-12-02T23:32:14.352Z",
+        "updated_at": "2026-12-03T15:26:13.202Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 7,
+    "fields": {
+        "name": "FileMaster",
+        "description": "Утилита для преобразования, сортировки и обработки файлов",
+        "image": "",
+        "category": 3,
+        "price": "165.00",
+        "created_at": "2026-12-03T13:53:13.999Z",
+        "updated_at": "2026-12-03T16:10:00.155Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 8,
+    "fields": {
+        "name": "PassGuard",
+        "description": "Генератор надежных паролей и менеджер учетных данных",
+        "image": "",
+        "category": 3,
+        "price": "195.00",
+        "created_at": "2026-12-03T13:55:11.600Z",
+        "updated_at": "2026-12-03T15:49:15.240Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 9,
+    "fields": {
+        "name": "SystemWatch",
+        "description": "Утилита мониторинга производительности компьютера",
+        "image": "",
+        "category": 3,
+        "price": "145.00",
+        "created_at": "2026-12-03T13:58:47.540Z",
+        "updated_at": "2026-12-03T15:23:08.252Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 10,
+    "fields": {
+        "name": "ProjectSpace",
+        "description": "Веб-приложение для управления проектами и командными задачами",
+        "image": "",
+        "category": 4,
+        "price": "265.00",
+        "created_at": "2026-12-03T14:09:55.619Z",
+        "updated_at": "2026-12-03T15:46:12.874Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 11,
+    "fields": {
+        "name": "FinanceBoard",
+        "description": "Сервис учета личных финансов, доходов и расходов",
+        "image": "",
+        "category": 4,
+        "price": "127.00",
+        "created_at": "2026-12-03T14:12:14.414Z",
+        "updated_at": "2026-12-03T16:07:47.487Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 12,
+    "fields": {
+        "name": "StockManager",
+        "description": "Веб-приложение для учета товаров и управления складскими запасами",
+        "image": "",
+        "category": 4,
+        "price": "657.00",
+        "created_at": "2026-12-03T14:14:13.105Z",
+        "updated_at": "2026-12-03T15:29:00.320Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 13,
+    "fields": {
+        "name": "ApiGateway",
+        "description": "Сервис маршрутизации и управления API-запросами",
+        "image": "",
+        "category": 5,
+        "price": "257.00",
+        "created_at": "2026-12-03T14:17:52.552Z",
+        "updated_at": "2026-12-03T16:15:09.970Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 14,
+    "fields": {
+        "name": "LogTracker",
+        "description": "Микросервис сбора, хранения и анализа системных логов",
+        "image": "",
+        "category": 5,
+        "price": "357.00",
+        "created_at": "2026-12-03T14:19:48.137Z",
+        "updated_at": "2026-12-03T16:03:24.380Z"
+    }
+},
+{
+    "model": "catalog.product",
+    "pk": 15,
+    "fields": {
+        "name": "NotifyHub",
+        "description": "Сервис централизованной отправки уведомлений через разные каналы",
+        "image": "",
+        "category": 5,
+        "price": "547.00",
+        "created_at": "2026-12-03T14:21:12.487Z",
+        "updated_at": "2026-12-03T15:52:30.247Z"
+    }
+}
+]
