@@ -59,6 +59,12 @@ class Product(models.Model):
         verbose_name_plural = 'Продукты'
 
     def __str__(self):
-        return self.name
+        return (f"Название родукта: {self.name}\n"
+                f"Описание: {self.description}\n"
+                f"Категория: {self.category}\n"
+                f"Цена: {self.price}\n"
+                f"Дата создания: {self.created_at}\n"
+                f"Дата последнего изменения: {self.updated_at}\n"
+        )
 
 
