@@ -14,6 +14,7 @@ class ProductAdmin(admin.ModelAdmin):
         'name',
         'category',
         'price',
+        'description',
     )
     list_filter = ('category',)
     search_fields = ('name', 'description')
