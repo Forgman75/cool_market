@@ -1,9 +1,17 @@
 from django.contrib import messages
 from django.shortcuts import redirect, render
+from catalog.models import Product
 
 
 def home(request):
     """Обработка запроса GET, возвращающего страницу home.html"""
+    # Получаем 5 последних созданных продуктов
+    products = Product.objects.order_by('-created_at')[:5]
+
+    # Выводим продукты в консоль
+    for product in products:
+        print(product)
+
     return render(request, template_name='home.html')
 
 
