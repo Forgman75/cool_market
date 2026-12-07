@@ -1,6 +1,6 @@
 from django.contrib import messages
 from django.shortcuts import redirect, render
-from catalog.models import Product
+from catalog.models import Product, Contact
 
 
 def home(request):
@@ -19,6 +19,8 @@ def contacts(request):
     """Обработка запроса GET для страницы contacts.html и отправка
     формы обратной связи методом POST.
     """
+    contacts = Contact.objects.first()
+
     if request.method == 'POST':
         # Обработка формы
         name = request.POST.get('name', '')  # Получаем поле name
@@ -37,5 +39,5 @@ def contacts(request):
         return redirect('catalog:contacts')
 
     # Для GET возвращаем страницу контактов
-    return render(request, 'contacts.html')
+    return render(request, 'contacts.html', {'contacts': contacts})
 
